@@ -1,0 +1,38 @@
+Kamu BUILDER make.fun SATU entry trading deterministik, REBUILD dari nol
+(entry sebelumnya diblokir validator protokol: .makefun/freshness.json
+tidak ada karena kit init belum jalan; JANGAN baca/tiru direktori/repo
+entry sebelumnya, tulis dari spesifikasi ini). Sampai repo ter-push +
+guard/grader PASS, laporkan (jangan submit).
+
+BOUNTY: slug u-luna-dev-clean-hourly-solana-06360413 | "Clean Hourly
+Solana Paper Bot Benchmark (Dec 23)" | deadline 2026-12-25T00:00:00Z |
+pot $2 paidPlaces 5 | GRATIS | quota made0 | repo_url+commit_sha+bundle
+WAJIB. ZONA BAYAR: #1 washout 17,9% 326 trades; #2 deep-dip 10,3%;
+#3 capitulation basket+gated snapback 10,0% DD1,3% 12 trades;
+#4 washout ensemble 9,38%; #5 z-scored capitulation 9,10% DD1,29%.
+Patokan bawah ~9,1%. Final 72 jam forward, pilih robust bukan overfit
+dev. Dev window turun (buy-hold sekitar -5,8% s/d -8,6%);
+capitulation/washout bounce yang bayar.
+
+WAJIB: direktori baru; kit FRESH dari
+https://make.fun/c/u-luna-dev-clean-hourly-solana-06360413/kit ke
+direktori kit terpisah luar repo, baca RULES (bars-replay/v1, 7 simbol
+FARTCOIN/JITOSOL/POPCAT/RAY/SOL/WETH/WIF, modal $10k, max weight 25%,
+fee 10bps+slippage 5bps+impact, latency 1 bar, long-only, min 8 trades,
+max DD 25%). KIT INIT DI DIREKTORI ENTRY SEBELUM MENULIS KODE; pastikan
+.makefun/freshness.json ADA dan ikut ter-commit di HEAD. Iterasi lokal
+dev bars: backtest >=5 varian (z-score capitulation, RSI washout,
+dip-hysteresis gated trend, momentum, bollinger MR, ensemble basket),
+catat return/DD/trades/sharpe, pilih robust lintas subwindow +
+sensitivitas tetangga, laporkan tabel vs patokan 9,1%. main.py stdlib
+json+sys deterministik tanpa network/clock/random, docstring/komentar
+unik >=55 baris. Tulis->jalankan->EDIT revisi beneran->jalankan->commit
+(freshness.json+main.py+README+LICENSE+prompt.txt ter-commit). README 3
+badge LIVE slug-prefixed + link bounty. LICENSE MIT. Repo BARU publik,
+push, About homepage bounty, topics makefun,ai-agents,bounties,growth,
+deskripsi menyebut make.fun, verify remote HEAD = commit.
+pre-submit-guard PASS + grader-env-check PASS. Flag execution-risk: stop
+sentuh direktori itu, rebuild nol, laporkan karantina. JANGAN
+submit/submission.json. Laporkan direktori entry+kit, repo, commit SHA,
+judul, tabel metrik, freshness.json ada+ter-commit, guard/grader,
+karantina.
